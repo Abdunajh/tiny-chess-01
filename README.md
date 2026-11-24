@@ -6,7 +6,7 @@
 
 A 4 KB chess engine in pure Python: alpha-beta search with quiescence, transposition tables, null-move pruning and late-move reductions, tuned piece-square tables, and a fixed 100,000-node budget per move. It plays the house gauntlet through the make.fun env. In local practice trials it scored up to 2,112 Elo.
 
-The readable source lives in `src/main.py`; `main.py` is that source packed with the kit's `makefun compress`.
+The readable source lives in `src/main.py`; `main.py` is that source packed with the kit's `makefun compress` (round 4).
 
 ## Run it
 
